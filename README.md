@@ -1,2 +1,2 @@
-# python trainig
+# python trainig - charts
 practice reppsitory.
