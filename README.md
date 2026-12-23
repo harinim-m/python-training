@@ -1,0 +1,2 @@
+# python trainig
+practice reppsitory.
