@@ -1,2 +1,1 @@
-# python trainig
-practice reppsitory.
+# python trainig - git practice
