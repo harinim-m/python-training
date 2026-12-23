@@ -1,2 +1,2 @@
-# python trainig - charts
-practice reppsitory.
+# Python Training - Charts and Git Practice
+Practice repository.
